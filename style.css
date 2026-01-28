@@ -1,0 +1,202 @@
+        *{
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            padding: 0;
+
+        }
+        .navbar{
+            height: 60px;
+            width: 100%;
+            background-color:transparent;
+            border: none;
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+            border-radius: 10px;
+            color: #fff;
+
+        }
+
+        .nav{
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            
+            
+        }
+        .navbar a:hover{
+            background-color: #fff;
+            color: black;
+            border-radius: 8px;
+        }
+
+        a{
+            color:#fff;
+            text-decoration: none;
+            font-weight: 900;
+            font-size: 17px;
+        }
+        select{
+            background-color: lightslategray;
+            font-size: 20px;
+        }
+        body{
+            background-color:  #0f171e;;
+        }
+
+        /**hero section **/
+        .hero-section{
+        background-image: url("movies.jpg/unnamed\ \(9\).jpg");
+        background-size: cover;           
+        background-repeat: no-repeat; 
+        height: 70vh;                 
+        width: 100%;
+        border-radius: 10px;
+        }
+
+
+        #prime-logo{
+            background-image: url("channels-logo-color._CB554929912_BR-6_AC_SX750_FMwebp_.webp");
+            background-size: cover;
+            height: 70px;
+            width: 120px;
+            position: absolute;
+            bottom: 700px;
+            left: 70px;
+        }
+
+        #plus a:hover {
+            color:black;
+            background-color: white;
+            border-radius: 50px;
+        }
+        #join-prime a:hover {
+            background-color:darkorange;
+            color: wheat;
+            border-radius: 90px;   
+            
+        }
+
+        /** main**/
+        .movies-list{
+            display: flex;
+            justify-content: space-between;
+        }
+        #movie1 {
+            background-image: url("movies.jpg/unnamed\ \(5\).jpg");
+            background-size: cover;
+            height: 350px;
+            width: 300px;
+        }
+        #movie2{
+            background-image: url("movies.jpg/unnamed.jpg");
+            background-size: cover;
+            height: 350px;
+            width: 300px;
+        }
+        #movie3{
+            background-image: url("movies.jpg/unnamed\ \(1\).jpg");
+            background-size: cover;
+            height: 350px;
+            width: 300px;
+        }
+        #movie4{
+            background-image: url("movies.jpg/unnamed\ \(2\).jpg");
+            background-size: cover;
+            height: 350px;
+            width: 300px;
+        }
+        #movie5{
+            background-image: url("movies.jpg/unnamed\ \(3\).jpg");
+            background-size: cover;
+            height: 350px;
+            width: 300px;
+        }
+        .show-list{
+            display: flex;
+            justify-content: space-between;
+        }
+        #show1{
+                background-image: url("tvshows.jpg/unnamed.jpg");
+            background-size: cover;
+            height: 350px;
+            width: 300px;
+        }
+        #show2{
+                background-image: url("tvshows.jpg/unnamed\ \(1\).jpg");
+            background-size: cover;
+            height: 350px;
+            width: 300px;
+        }
+        #show3{
+            background-image: url("tvshows.jpg/unnamed\ \(2\).jpg");
+            background-size: cover;
+            height: 350px;
+            width: 300px;
+        }
+        #show4{
+            background-image: url("tvshows.jpg/unnamed\ \(3\).jpg");
+            background-size: cover;
+            height: 350px;
+            width: 300px;
+        }
+        #show5{
+            background-image: url("tvshows.jpg/unnamed\ \(5\).jpg");
+            background-size: cover;
+            height: 350px;
+            width: 300px;
+        }
+
+        /**footer**/
+        .foot{
+            position: relative; 
+        height: 100px;
+        background-color: #0f0f0f; 
+        }
+
+
+        #foot-prime-logo {
+        background-image: url("channels-logo-color._CB554929912_BR-6_AC_SX750_FMwebp_.webp");
+        background-size: cover;
+            height: 70px;
+            width: 120px;
+            position: absolute;
+            top:700px;
+            left: 50%;
+        }
+        .foot2 {
+        position: absolute;
+        top: 785px;
+        left: 450px;
+        display: flex;
+        gap: 20px; 
+        }
+
+        .foot2 a {
+        color: blue;
+        text-decoration: none;
+        font-size: 14px;
+        }
+
+        .foot2 a:hover {
+        text-decoration: underline;
+        }
+
+        .movies-list p a,
+        .show-list p a {
+        display: block; 
+        width: 100%;
+        height: 100%;
+        }
+            
+
+        .movies-list p,
+        .show-list p {
+        border-radius: 15px;
+        transition: transform 0.4s ease;
+        }
+
+        .movies-list p:hover,
+        .show-list p:hover {
+        transform: scale(1.3);  
+        }

@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Show3</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        *{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 0;
+
+}
+.navbar{
+    height: 60px;
+    width: 100%;
+    /**background-color:rgba(35,47,62,1)**/
+    background-color: #0f171e24;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    border-radius: 10px;
+    color: #fff;
+
+}
+
+.nav{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    
+    
+}
+.navbar a:hover{
+    background-color: #fff;
+    color: black;
+    border-radius: 8px;
+}
+
+a{
+    color:#fff;
+    text-decoration: none;
+    font-weight: 900;
+    font-size: 17px;
+}
+select{
+    background-color: lightslategray;
+    font-size: 20px;
+}
+body{
+    background-color: black
+}
+/** hero-section **/
+.hero-section{
+  background-image: url("tvshows.jpg/unnamed\ \(2\).jpg");
+  background-size: cover;           
+  background-repeat: no-repeat; 
+  height: 90vh;                 
+  width: 100%;
+}
+.hero-section a:hover {
+    background-color:white !important;
+    color: black !important;
+}
+.season-box{
+    display: flex;
+    align-items: center;
+    background-color:gray;
+    position: absolute;
+    left: 60px;
+    top: 210px;
+    height: 50px;
+    width: 190px;
+    border-radius: 15px;
+    color: white;
+    font-size: 20px;
+}
+.season-box select{
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 20px;
+}
+.season-box:hover{
+    color: black;
+    background-color:#fff;
+    border: 5px solid darkred;
+}
+#select:hover{
+    color: black;
+    background-color: #fff;
+}
+.button{
+    display: flex;
+    gap: 10px;
+    position: absolute;
+    top: 540px;
+    left: 40px;
+    height: 60px;
+}
+
+.prime-btn{
+    background: transparent;
+    color: white;
+    border: none;
+    font-size: 18px;
+    border-radius: 10px;
+}
+
+.prime-btn:hover{
+    color: #0f0f0f;
+    background-color: azure;
+    border: 5px solid darkgoldenrod;
+}
+
+
+
+
+
+
+#Detail{
+    font-size: 25px;
+    font-weight: 900;
+    color: #fff;
+    position: absolute;
+    top: 850px;
+    left: 70px;}
+    .foot{
+       position: relative; 
+  height: 100px;
+  background-color: #0f0f0f; 
+}
+
+/**footer**/
+.foot{
+       position: relative; 
+  height: 100px;
+  background-color: #0f0f0f; 
+}
+
+
+#foot-prime-logo {
+  background-image: url("channels-logo-color._CB554929912_BR-6_AC_SX750_FMwebp_.webp");
+  background-size: cover;
+    height: 70px;
+    width: 120px;
+    position: absolute;
+    top:700px;
+    left: 50%;
+}
+.foot2 {
+  position: absolute;
+  top: 785px;
+  left: 450px;
+  display: flex;
+}
+footer, a:hover {
+    background-color:white !important;
+    color: black !important;
+}
+
+
+
+
+    </style>
+</head>
+<body>
+      <header>
+        <div class="navbar">
+            <div class="nav">
+              <a href="https://www.primevideo.com">Prime Vedio</a>  
+              <a href="index.html">Home</a>
+              <a href="https://www.primevideo.com">Movies</a>
+              <a href="https://www.primevideo.com">Tv Shows</a>
+              <a href="https://www.primevideo.com">Live Tv</a>
+              <span style="color: aliceblue;">!</span>
+              <div style="margin: 170px;"></div>
+              <p class="icon-text"><i class="fa-brands fa-web-awesome"></i><a href="https://www.primevideo.com">Subscription</a></p>
+              <p><i class="fa-solid fa-magnifying-glass"></i></p>
+              <select>
+                <option>EN</option>
+                  <option>Hindi</option>
+                    <option>Telugu</option>
+                      <option>Tamil</option>
+                        <option>Marathi</option>
+              </select>
+              <p>
+            <a href="#"><i class="fa-solid fa-bars"></i></a></p>
+            <p><i class="fa-solid fa-user"></i></p>
+            </div>
+        </div>
+    </header>
+    <main class="hero">
+        <div class="hero-section">
+            <h1 style="font-size: 50px; font-weight: 900; color: aliceblue;padding: 60px;">BLEACH</h1>
+                  <div class="season-box">
+                        <i class="fa-solid fa-bag-shopping select"></i>
+                         <span>Seaion</span>
+                    <select id="select">
+                         <option>Season 1</option>
+                         <option>Season 2</option>
+                         <option>Season 3</option>
+                      </select>
+                          </div>
+
+            
+            <p style="color: #fff; font-size: 25px; margin-left: 50px;margin-top: 60px;">The road to mastering his Soul Reaper destiny grows ever more treacherous. Ichigo and his allies push beyond the limits<br> of the human world as deadly new enemies arise to challenge their resolve. Will<br> they overcome each trial to defend their bonds, or will the darkness of<br> the spiritual realms consume their hopes forever?</p>
+            <p style="color:darkgray; font-size: 19px;padding: 25px;margin-left: 30px;">IMDb 9.8 Episode -390 </p>
+            <p style="color: #fff; background-color: rgba(169, 169, 169, 0.415);width:40px;position: absolute;top: 450px;left: 290px;">X-ray</p>
+            
+            <p style="color: #fff; background-color: rgba(169, 169, 169, 0.388);width:60px;position: absolute;top: 450px;left: 350px;">UHD</p>
+
+            <p style="color: #fff; background-color: rgba(169, 169, 169, 0.388);width:60px;position: absolute;top: 450px;left: 430px;">U/A 16+</p>
+             <p style="color: #fff; background-color: rgba(169, 169, 169, 0.388);width:25px;position: absolute;top: 450px;left: 495px;"><i class="fa-solid fa-bolt-lightning"></i></p>
+             <p style="color: #fff; background-color: rgba(169, 169, 169, 0.388);width:25px;position: absolute;top: 450px;left: 530px;"><i class="fa-solid fa-share-from-square"></i></p>
+             <p style="color: #fff; background-color: rgba(169, 169, 169, 0.388);width:60px;position: absolute;top: 450px;left: 570px; font-weight: bold;">AD)))</p>
+             <p id="action" style="color: aliceblue; font-size: 19px; font: weight 900px;"><a href="https://www.primevideo.com" style="margin-left: 55px;">Shonen - Action-Adventure</a> Comedy</p>
+             
+                                <div class="button">
+                                   <button class="prime-btn"><i class="fa-solid fa-play"></i> Play Season 3, Episode 1</button>
+                                   <button class="prime-btn">Watch with Prime</button>
+                                 </div>
+
+                <a href="https://www.amazon.com" style="position: absolute;left: 60px;top: 620px;font-size: 25px;background-color:hsla(0, 0%, 100%, .2);border-radius: 15px;border: 0.5px solid grey;">Rent <br> $99</a>
+                           <a href="https://www.amazon.com" style="position: absolute;left: 150px;top: 620px;font-size: 25px;background-color:hsla(0, 0%, 100%, .2);border-radius: 15px;border: 0.5px solid grey;">More Purchase<br>option</a>
+                               <a href="https://www.amazon.com" style="position: absolute;left: 380px;top: 620px;font-size: 50px;background-color:hsla(0, 0%, 100%, .2);border-radius: 50px;border: 0.5px solid grey;"><i class="fa-solid fa-video"></i></a>
+                         <a href="https://www.amazon.com" style="position: absolute;left: 460px;top: 620px;font-size: 50px;background-color:hsla(0, 0%, 100%, .2);border-radius: 10px;border: 0.5px solid grey;">+</a> 
+                         <a href="https://www.amazon.com" style="position: absolute;left: 510px;top: 620px;font-size: 50px;background-color:hsla(0, 0%, 100%, .2);border-radius: 10px;border: 0.5px solid grey;"><i class="fa-regular fa-thumbs-up"></i></a> 
+                            <a href="https://www.amazon.com" style="position: absolute;left: 600px;top: 620px;font-size: 50px;background-color:hsla(0, 0%, 100%, .2);border-radius: 10px;border: 0.5px solid grey;"><i class="fa-solid fa-share"></i></a>  
+                    
+             </div>
+             <p style="color: antiquewhite;position: absolute;top: 710px;left: 100px;"><i class="fa-solid fa-ticket"></i> available for rent</p>
+             <p style="color: grey; font-size: 20px;margin-left: 20px;font-weight: 900;position: absolute;top:750px;">Rentals include 30 days to start watching this video and 48 hours to finish once started.</p>
+</div>
+
+
+    </main>
+    <div id="Detail">Detail's</div>
+    <h1 style="color: #fff;font-size: 25px;padding: 60px;margin-left: 30px;margin-top: 60px;">More Info</h1>
+    
+    <h1 style="color: #fff;font-size: 40px;margin-left: 50px;">Content advisory</h1>
+    <p style="color: gray;font-size: 25px;margin-left: 60px;margin-top: 20px;">Violence, sword combat, intense battles, mild bloodshed, supernatural themes, peril, emotional moments, and flashing lights that may affect photosensitive viewers.
+</p>
+    <h1 style="color: #fff;font-size: 40px;margin-left: 50px;">Audio languages</h1>
+    <p style="color: gray;font-size: 25px;margin-left: 60px;margin-top: 20px;">English, Japanese, हिन्दी, Español (Latinoamérica), Español (España),
+Français, Italiano, Português (Brasil), Deutsch
+Français, Italiano, Português (Brasil), Deutsch
+</p>
+<h1 style="color: #fff;font-size: 40px;margin-left: 50px;">Subtitles</h1>
+    <p style="color: gray;font-size: 25px;margin-left: 60px;margin-top: 20px;">English [CC], Español (Latinoamérica), Español (España), Français, Italiano,
+Português (Brasil), Português (Portugal), Nederlands, Svenska, ไทย, Polski
+</p>
+<h1 style="color: #fff;font-size: 40px;margin-left: 50px;">Directors</h1>
+<p><a href="#" style="margin-left: 50px;font-size: 20px;text-decoration: underline;line-height: 100px;">Noriyuki Abe / Various (depending on episodes)</a></p>
+<h1 style="color: #fff;font-size: 40px;margin-left: 50px;">Producers</h1>
+<p><a href="#" style="margin-left: 50px;font-size: 20px;text-decoration: underline;line-height: 100px;">Tite Kubo, TV Tokyo, Pierrot</a></p>
+<h1 style="color: #fff;font-size: 40px;margin-left: 50px;">Cast</h1>
+<p><a href="#" style="margin-left: 50px;font-size: 20px;text-decoration: underline;line-height: 100px;">Masakazu Morita, Fumiko Orikasa, Yuki Matsuoka, Hiroki Yasumoto,
+Kentarō Itō, Romi Park, Shinichiro Miki</a></p>
+<h1 style="color: #fff;font-size: 40px;margin-left: 50px;">Studio</h1>
+<p style="color: gray;font-size: 25px;margin-left: 60px;margin-top: 20px;">TV Tokyo, Pierrot
+</p>
+<p style="color: gray;font-size: 20px;position: absolute;top: 2000px;left: 55px;">By clicking play, you agree to our <a> Terms of Use.</a></p>
+<div style="border: 2px solid gray;margin-top: 130px;margin-left: 60px;margin-right: 60px;"></div>
+
+
+
+<footer>
+      <div class="foot">
+        <h1 style="color: #fff;font-size: 40px;margin-left: 50px;margin-top: 70px;">Feedback</h1>
+<p><a href="#" style="color: #fff;background-color: gray; font-size: 30px;margin-left: 50px;">Send us feedback</a></p>
+<h1 style="color: #fff;font-size: 25px;margin-left: 50px;margin-top: 70px;">support</h1>
+<a href="#" style="margin-left: 50px;text-decoration: underline;">Get help</a>
+
+        <div id="foot-prime-logo"></div>
+        <p class="foot2">
+          <a href="https://www.primevideo.com">Terms and Privacy Notice</a>
+               <a href="https://www.primevideo.com">Send us feedback</a>
+                    <a href="https://www.primevideo.com">Help</a>
+        </p>
+        <p style="color: darkgray;font-size: 20px;position: absolute;top: 785px;left: 900px;">feedbackHelp© 1996-2025, Amazon.com, Inc. or its affiliates</p>
+
+      </div>
+    </footer>
+
+
+</body>
+</html>
